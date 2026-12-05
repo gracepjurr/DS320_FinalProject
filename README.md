@@ -1,4 +1,4 @@
-# DS320 Final Project: [Descriptive Title]
+# DS320 Final Project: 
   One or two sentences: what the repo is.
 
 ## Overview
@@ -12,16 +12,8 @@
   (temperature, precipitation, wind speed, and wind gusts). Compare both on the same flights.
   
 ## Repo Structure
- .
-├── README.md
-├── Data/
-│   ├── [ATL_Flights_and_Weather_2025].zip  # [description]
-│   ├── [ATL_Arrivals_2025_Cleaned].zip     # [description]
-│   └── [open_meteo-33.75N84.50W302m].csv   # [description]
-└── Notebooks/
-    ├── [data_integration].ipynb   # Merges flights and weather into the combined dataset
-    ├── [task1_weather_analysis].ipynb   # Task 1: arrival delays across weather conditions
-    └── [task2_delay_prediction].ipynb   # Task 2: baseline vs. weather-augmented models
+ 
+ [fix this]
 
 ## Getting Started
 
