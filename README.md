@@ -27,12 +27,14 @@ cd DS320_FinalProject
 #### Install Dependencies
 
 **Option A: Google Colab**
+
 Open each notebook in Colab. Most required packages (pandas and io) are preinstalled, 
 so no setup is needed. Upload or mount the `Data/` files as described in "Obtain the Data."
 If a package is missing, run `!pip install -r requirements.txt` in a
 cell after uploading `requirements.txt` to the Colab session.
 
 **Option B: Local environment**
+
 Python `[version 3.10+]` is required (tested on 3.12).
 
     ```bash
@@ -49,7 +51,7 @@ so no download is needed to run the project.
 ### 3. Running the Project
 
  After cloning and making note of any installation dependencies, run the Jupyter notebook files for 
- Task 1 (`Task1_Weather_Analysis.ipynb`) and Task 2 (`Task2_Delay_Prediction.ipynb`)found under the 
+ Task 1 (`Task1_Weather_Analysis.ipynb`) and Task 2 (`Task2_Delay_Prediction.ipynb`) found under the 
  *Notebooks* folder of the repo. 
  
  To recreate combined data, download RAW data files and import them into the `Mathcing_Flights_and_Weather.pynb`
@@ -61,8 +63,7 @@ so no download is needed to run the project.
 ### Task 1: Delay Prediction [COMPLETE] -  need more info
 ### Task 2: Weather Analysis [COMPLETE] -  need more info
 
-## Incomplete Components
-[COMPLETE] -  need more info 
+## Incomplete Components [COMPLETE] -  need more info 
 
 ## Known Limitations
 - **Correlation, not causation.** Delays can be impacted by other factors (airline
