@@ -45,8 +45,13 @@ Python `[version 3.10+]` is required (tested on 3.12).
     
 ### 2. Obtain the Data
 
-The combined dataset is included at `[Data/ATL_Flights_and_Weather_2025.zip]`, 
-so no download is needed to run the project. 
+The [Data folder](Data/) contains the original flight and weather data files, along with the merged dataset ([`ATL_Flights_and_Weather_2025.zip`](Data/ATL_Flights_and_Weather_2025.zip)). You can use the merged dataset directly for Tasks 1 and 2. To recreate it from the original files, run [`Notebooks/Matching_Flights_and_Weather.ipynb`](Notebooks/Matching_Flights_and_Weather.ipynb).
+
+### 3. Running the Project
+
+Run the [Task 1 notebook](Notebooks/Task1_Weather_Analysis.ipynb) to compare arrival delays across weather conditions. Run the [Task 2 notebook](Notebooks/Task2_Delay_Prediction.ipynb) to test whether adding weather data improves delay predictions.
+
+To recreate the merged dataset, use the flight and weather files in `Data/` as inputs to [Matching_Flights_and_Weather.ipynb](Notebooks/Matching_Flights_and_Weather.ipynb). This notebook matches each flight’s scheduled arrival hour to the hourly weather data.
 
 ### 3. Running the Project
 
