@@ -60,8 +60,8 @@ so no download is needed to run the project.
 
 ## Preliminary Results
 
-### Task 1: Delay Prediction [COMPLETE] -  need more info
-### Task 2: Weather Analysis [COMPLETE] -  need more info
+### Task 1: Weather Analysis [COMPLETE] -  need more info
+### Task 2: Delay Prediction [COMPLETE] -  need more info
 
 ## Incomplete Components [COMPLETE] -  need more info 
 
