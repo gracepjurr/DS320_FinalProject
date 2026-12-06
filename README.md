@@ -1,5 +1,7 @@
-# DS320 Final Project: 
-  One or two sentences: what the repo is.
+# DS320 Final Project: Weather and Arrival Delays at the Atlanta Airport
+  
+  Predicting flight arrival delays into the Hartsfield-Jackson Airport (ATL) airport using BTS flight records 
+  and Open-Meteo's historical weather data collected from 2025. 
 
 ## Overview
   
@@ -11,27 +13,53 @@
   scheduled arrival time) and a second version of the model with added weather features
   (temperature, precipitation, wind speed, and wind gusts). Compare both on the same flights.
   
-## Repo Structure
- 
- [fix this]
-
 ## Getting Started
 
-### 1. Install Dependencies
-COMPLETE
-[Include platform versions (python, colab, r, etc)]
+### 1. Installation
 
+#### Clone the Repository 
+
+```bash
+git clone https://github.com/<yourname>/DS320_FinalProject.git
+cd DS320_FinalProject
+```
+
+#### Install Dependencies
+
+**Option A: Google Colab**
+Open each notebook in Colab. Most required packages (pandas and io) are preinstalled, 
+so no setup is needed. Upload or mount the `Data/` files as described in "Obtain the Data."
+If a package is missing, run `!pip install -r requirements.txt` in a
+cell after uploading `requirements.txt` to the Colab session.
+
+**Option B: Local environment**
+Python `[version 3.10+]` is required (tested on 3.12).
+
+    ```bash
+    git clone https://github.com/<yourname>/DS320_FinalProject.git
+    cd DS320_FinalProject
+    pip install -r requirements.txt
+    ```
+    
 ### 2. Obtain the Data
 
-The combined dataset is included at `[/Data/ATL_Flights_and_Weather_2025.zip]`, so no download is needed to
-run the project. 
+The combined dataset is included at `[Data/ATL_Flights_and_Weather_2025.zip]`, 
+so no download is needed to run the project. 
 
-To recreate it from raw sources:
-[COMPLETE]
+### 3. Running the Project
 
-## Preliminary Results (?)
-### Task 1: Delay Prediction
-### Task 2: Weather Analysis
+ After cloning and making note of any installation dependencies, run the Jupyter notebook files for 
+ Task 1 (`Task1_Weather_Analysis.ipynb`) and Task 2 (`Task2_Delay_Prediction.ipynb`)found under the 
+ *Notebooks* folder of the repo. 
+ 
+ To recreate combined data, download RAW data files and import them into the `Mathcing_Flights_and_Weather.pynb`
+ notebook. This notebook applies the data integration practices to produce the combined data set used to
+ complete Task 1 and Task 2. 
+
+## Preliminary Results
+
+### Task 1: Delay Prediction [COMPLETE] -  need more info
+### Task 2: Weather Analysis [COMPLETE] -  need more info
 
 ## Incomplete Components
 [COMPLETE] -  need more info 
@@ -43,7 +71,11 @@ To recreate it from raw sources:
 and only the arrival flights are covered, so it may not be scalable to the rest of 
 the U.S. Airports. The weather at the origin airport and along the route is not captured.
 - **Single year.** Only 2025 is used, and weather patterns change year to year. 
-It may be difficult to build efficient reports off of old data. 
+It may be difficult to build efficient reports off of old data.
+- **Model limitations:** The Task 2 model is *Decision Tree with CatBoost*. The CataBoost
+element of the tree may miss finer details depending on max depth of tree. There is also a 
+higher memory and computational cost for training the model, and the resulting trees can be
+more challenging to interpret than a single tree model. 
 
 ## Data Sources and Acknowledgements
 
