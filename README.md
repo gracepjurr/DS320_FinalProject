@@ -65,10 +65,18 @@ To recreate the merged dataset, use the flight and weather files in `Data/` as i
 
 ## Preliminary Results
 
-### Task 1: Weather Analysis [COMPLETE] -  need more info
+### Task 1: Weather Analysis
+
+Flights scheduled to arrive during rainy hours averaged about 12 minutes more delay than those scheduled during calmer hours. 
+About 26% arrived at least 15 minutes late during rainy hours, compared with 16% during calmer hours.
+
 ### Task 2: Delay Prediction [COMPLETE] -  need more info
 
-## Incomplete Components [COMPLETE] -  need more info 
+## Incomplete Components
+
+All major project components have been implemented at this time. Minor refinements may be made before the final submission.
+
+Further analysis of the overall project results is still needed before the final submission.
 
 ## Known Limitations
 - **Correlation, not causation.** Delays can be impacted by other factors (airline
