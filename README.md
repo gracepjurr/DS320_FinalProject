@@ -49,7 +49,7 @@ The [Data folder](Data/) contains the original flight and weather data files, al
 
 ### 3. Running the Project
 
-Run the [Task 1 notebook](Notebooks/Task1_Weather_Analysis.ipynb) to compare arrival delays across weather conditions. Run the [Task 2 notebook](Notebooks/Task2_Delay_Prediction.ipynb) to test whether adding weather data improves delay predictions.
+Run the [Task 1 notebook](Notebooks/Task1_Weather_Analysis.ipynb) to compare arrival delays across weather conditions. Run the [Task 2 notebook](Notebooks/Task2_ATL_Airport_Decision_Tree_Analysis.ipynb) to test whether adding weather data improves delay predictions.
 
 To recreate the merged dataset, use the flight and weather files in `Data/` as inputs to [Matching_Flights_and_Weather.ipynb](Notebooks/Matching_Flights_and_Weather.ipynb). This notebook matches each flight’s scheduled arrival hour to the hourly weather data.
 
