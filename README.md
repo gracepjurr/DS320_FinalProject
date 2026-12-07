@@ -70,11 +70,14 @@ To recreate the merged dataset, use the flight and weather files in `Data/` as i
 Flights scheduled to arrive during rainy hours averaged about 12 minutes more delay than those scheduled during calmer hours. 
 About 26% arrived at least 15 minutes late during rainy hours, compared with 16% during calmer hours.
 
-### Task 2: Delay Prediction [COMPLETE] -  need more info
+### Task 2: Delay Prediction 
+
+Current findings do not show that including weather data improves model performance from baseline.  
 
 ## Incomplete Components
 
 All major project components have been implemented at this time. Minor refinements may be made before the final submission.
+Including data and predictions surrounding Arrivals in addition to Departures would fall under this condition. 
 
 Further analysis of the overall project results is still needed before the final submission.
 
