@@ -56,10 +56,10 @@ To recreate the merged dataset, use the flight and weather files in `Data/` as i
 ### 3. Running the Project
 
  After cloning and making note of any installation dependencies, run the Jupyter notebook files for 
- Task 1 (`Task1_Weather_Analysis.ipynb`) and Task 2 (`Task2_Delay_Prediction.ipynb`) found under the 
+ Task 1 (`Task1_Weather_Analysis.ipynb`) and Task 2 (`Task2_ATL_Airport_Decision_Tree_Analysis.ipynb`) found under the 
  *Notebooks* folder of the repo. 
  
- To recreate combined data, download RAW data files and import them into the `Mathcing_Flights_and_Weather.pynb`
+ To recreate combined data, download RAW data files and import them into the `Mathcing_Flights_and_Weather.ipynb`
  notebook. This notebook applies the data integration practices to produce the combined data set used to
  complete Task 1 and Task 2. 
 
