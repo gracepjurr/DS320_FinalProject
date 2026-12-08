@@ -9,9 +9,7 @@
 
 - **Task 1 (Weather Analysis):** Compare average arrival delays across rainy,
   windy, and calmer conditions, reporting flight counts per group.
-- **Task 2 (Delay Prediction):** Train a baseline model (using airline, origin airport, and
-  scheduled arrival time) and a second version of the model with added weather features
-  (temperature, precipitation, wind speed, and wind gusts). Compare both on the same flights.
+- **Task 2 (Delay Prediction):** Train a Decision Tree and a CatBoost model to predict arrival delays at ATL. For each model, compare a flight-information baseline with versions that add weather, traffic, or both.
   
 ## Getting Started
 
@@ -72,7 +70,7 @@ About 26% arrived at least 15 minutes late during rainy hours, compared with 16%
 
 ### Task 2: Delay Prediction 
 
-Current findings do not show that including weather data improves model performance from baseline.  
+Adding weather to the baseline increased mean absolute error from 26.44 to 26.95 minutes for the Decision Tree and from 26.77 to 26.94 minutes for CatBoost.
 
 ## Incomplete Components
 
