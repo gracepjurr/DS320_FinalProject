@@ -5,7 +5,9 @@
 
 ## Overview
   
-  Flight delays at Atlanta's Hartsfield-Jackson Airport (ATL) often cause missed connections. We'll combine flight records with hourly weather data to determine which conditions are linked to longer delays and whether weather improves arrival-time predictions. Better predictions would let airlines warn passengers sooner, giving those with connections more time to check their options or rebook.
+  Flight delays at Atlanta's Hartsfield-Jackson Airport (ATL) often cause missed connections.
+  We'll combine flight records with hourly weather data to determine which conditions are linked to longer delays and whether weather improves arrival-time predictions. 
+  Better predictions would let airlines warn passengers sooner, giving those with connections more time to check their options or rebook.
 
 - **Task 1 (Weather Analysis):** Compare average arrival delays across rainy,
   windy, and calmer conditions, reporting flight counts per group.
@@ -93,6 +95,21 @@ It may be difficult to build efficient reports off of old data.
 element of the tree may miss finer details depending on max depth of tree. There is also a 
 higher memory and computational cost for training the model, and the resulting trees can be
 more challenging to interpret than a single tree model. 
+
+## AI Disclosure
+
+### General
+- ChatGPT was used to assist with understanding file compression (ZIP) and extraction
+for the larger datasets. (This was primarily in connection to applications with GitHub). 
+
+### Data Integration
+
+### Task 1
+- ChatGPT was used for debugging purposes after code was created. 
+
+### Task 2
+- ChatGPT was referenced for assistance with model selection for this task. 
+It helped explain benefits and appropriate usage for different models which impacted final model choice. 
 
 ## Data Sources and Acknowledgements
 
