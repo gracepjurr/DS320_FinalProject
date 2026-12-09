@@ -77,6 +77,7 @@ Both planned tasks were implemented using the merged dataset.
 for the larger datasets. (This was primarily in connection to applications with GitHub). 
 
 ### Data Integration
+- We asked ChatGPT questions when we got stuck on our code for joining the flight and weather data.
 
 ### Task 1
 - ChatGPT was used for debugging purposes after code was created. 
