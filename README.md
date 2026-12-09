@@ -70,6 +70,21 @@ Both planned tasks were implemented using the merged dataset.
 - **Single year.** The analysis covers 2025. Weather and flight operations can vary from year to year.
 - **Model limitations.** We tested a Decision Tree and CatBoost separately. CatBoost can capture more complex patterns, but it takes more computation to train and is harder to interpret than a single decision tree.
 
+## AI Disclosure
+
+### General
+- ChatGPT was used to assist with understanding file compression (ZIP) and extraction
+for the larger datasets. (This was primarily in connection to applications with GitHub). 
+
+### Data Integration
+
+### Task 1
+- ChatGPT was used for debugging purposes after code was created. 
+
+### Task 2
+- ChatGPT was referenced for assistance with model selection for this task. 
+It helped explain benefits and appropriate usage for different models which impacted final model choice. 
+
 ## Data Sources and Acknowledgements
 
 ### Weather Data
